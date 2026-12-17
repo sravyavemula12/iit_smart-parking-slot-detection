@@ -1,0 +1,5 @@
+train: C:/Users/narot/Downloads/parking_dashboard/backend/model/train/images
+val: C:/Users/narot/Downloads/parking_dashboard/backend/model/train/images
+
+nc: 2
+names: ['empty', 'occupied']
